@@ -1,4 +1,4 @@
-# Kravspesifikasjoner
+## Kravspesifikasjoner
 Oppdateres fortløpende. 
 
 - Man programmerer en robot som beveger seg på et kart ved hjelp av kort (moves) som tilsvarer enkle bevegelser
@@ -14,7 +14,7 @@ Oppdateres fortløpende.
   ###### 3: Spillrunden gjennomføres med fem faser. I hver fase utføres robotens program for den fasen, elementer på brettet beveger seg, og lasere skyter, skade deles ut
   ###### 4: Opprydning: eventuelle optionskort deles ut, skade fjernes og roboter i powerdown vekkes til live igjen, roboter som gjenoppstår fra de døde settes ut på brettet igjen
 
-## MVP
+### MVP
 - Ha et spillebrett
 - Vise en brikke
 - Kunne flytte en brikke
@@ -42,7 +42,7 @@ Oppdateres fortløpende.
 - For mye skade brenner fast programkort fra runde til runde
 
 
-## Nice to have
+### Nice to have
 
 - Kunne ta powerdown for å reparere skade
 - Options-kort, som endrer reglene for deg (bad stuff for andre, good stuff for deg osv)
