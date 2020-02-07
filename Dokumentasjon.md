@@ -8,7 +8,7 @@ Vil bli oppdatert fortløpende.
 - Vil man spille til alle kommer i mål eller dør? (tvilsomt?)
  Eller avsluttes spillet når første spiller kommer i mål?
 - Gameloop er rundebasert, hver runde består av 5 faser.
-  0: Roboter som skal i powerdown settes i powerdown
+  ###### 0: Roboter som skal i powerdown settes i powerdown
   1: Kort deles ut
   2: Alle programmerer robotens fem faser (1 programkort pr fase). Spillere godkjenner sine kort og kan deretter ikke
      endre dem (de er da overført til roboten). Når nest siste spiller har godkjent sine kort, får sistemann 30 sekunder 
