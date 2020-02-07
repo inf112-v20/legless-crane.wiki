@@ -1,5 +1,5 @@
 # Kravspesifikasjoner
-Vil bli oppdatert fortløpende. 
+Oppdateres fortløpende. 
 
 - Man programmerer en robot som beveger seg på et kart ved hjelp av kort (moves) som tilsvarer enkle bevegelser
 - Man vinner ved å besøke alle flaggende i stigende rekkefølge
@@ -16,7 +16,7 @@ Vil bli oppdatert fortløpende.
 
 ## MVP
 - Ha et spillebrett
-- Vvise en brikke
+- Vise en brikke
 - Kunne flytte en brikke
 - Spille fra ulike maskiner
 - Dele ut kort
