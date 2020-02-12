@@ -2,7 +2,7 @@
 Vi møtes for å se mer på issues på project board. Litt roligere uke, siden noen har eksamener. 
 
 ### Mandag 10.02
-Kort møte etter første innlevering for å se på project board. Vi ble enige om å plukke ut 1-2 issues hver til å jobbe videre med på egenhånd den kommende uken. Enige om å forsøke parprogrammering uken deretter. 
+Kort møte etter første innlevering for å se på project board. Vi ble enige om å plukke ut 1-2 issues hver til å jobbe videre med på egenhånd den kommende uken. Vil forsøke parprogrammering uken deretter. 
 
 ### Fredag 07.02
 Vi samles for en siste gjennomgang før innlevering av første obligatorisk oppgave. Sindre starter med å gå mer detaljert gjennom kodeoppsettet på GitHub. Vi ser videre på UML, tester ut funksjonen som Intellij Ultimate har. Vi lager en plan for innlevering og delegerer de oppgavene som gjenstår, går gjennom retrospektiv samt blir enige om et nytt gruppemøte like over helgen.
