@@ -1,5 +1,5 @@
 ### Onsdag 12.02.
-Vi møtes for å se mer på issues på project board. Litt roligere uke, siden noen har eksamener. 
+Vi møtes for å se mer på issues på project board. Litt roligere uke, siden noen har eksamener.  
 
 ### Mandag 10.02
 Kort møte etter første innlevering for å se på project board. Vi ble enige om å plukke ut 1-2 issues hver til å jobbe videre med på egenhånd den kommende uken. Vil forsøke parprogrammering uken deretter. 
