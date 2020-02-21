@@ -1,0 +1,3 @@
+- Oversikt og valg av design
+- Brukermanual?
+- "Behind the curtains"
