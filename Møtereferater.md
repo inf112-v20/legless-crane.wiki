@@ -1,3 +1,11 @@
+### Mandag 24.02
+Vi jobber med oblig 2, samt blir enige om å møtes hver dag frem mot neste innlevering. 
+
+
+### Onsdag 19.02
+Gikk igjennom deloppgavene i oblig 2 og sjekket hvordan vi ligger an, et lite retrospektiv ble gjort med tanke på hva som har blitt gjort så langt i prosjektet. Sindre må slappe litt mer av på kode-fronten og skal heller være med på parprogrammering med resten framover denne sprinten.
+
+
 ### Onsdag 12.02.
 Vi møtes for å se mer på issues på project board. Litt roligere uke, siden noen har eksamener.  
 
