@@ -1,3 +1,9 @@
+### Torsdag 27.02
+Gruppemedlemmene jobbet videre med sine oppgaver. Gikk gjennom retrospektiv og siste finpuss. 
+
+### Onsdag 26.02
+Gruppemedlemmene fordelte oppgaver seg i mellom med "deadline" til dagen etter. Planla å møtes påfølgende torsdag for oppdatering, samt utføre resterende oppgaver før innlevering av obligatorisk oppgave 2. 
+
 ### Mandag 24.02
 Vi jobber med oblig 2, samt blir enige om å møtes hver dag frem mot neste innlevering. 
 
