@@ -1,5 +1,8 @@
+### Torsdag 19.03
+Gjennomførte andre gruppeprogrammeringsøkt, Hedda delte skjerm og kodet med innspill fra resten
+
 ### Onsdag 18.03
-- agenda, begynne parprogrammering som avtalt i møtet dagen før for issues tidligere bestemt.
+Gjennomførte første gruppeprogrammeringsøkt, Sindre delte skjerm og kodet med innspill fra resten
 
 ### Tirsdag 17.03
 Fortsatte gjennomgang av prosjekttavlen, Definerte bedre det som var i Todo og in progress, lot backlog ligge litt løst før en senere gjennomgang underveis eller ved neste sprint.
