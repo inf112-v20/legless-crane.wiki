@@ -1,14 +1,27 @@
+### Torsdag 27.03
+Gjennomgang av Oblig3.md før innlevering, retrospektiv gjort og planlegging for neste sprint.
+Assigner issues og blir enige om frister.
+Generelle innleveringsfrister -> Tirsdag, Fredag
+**Alle tilstede**
+
+###  Onsdag 26.03
+Gjennomgang om hva som må gjøres før innlevering fredag, hvilke issues som gjenstår og litt hva som må gjøres før neste sprint for å komme i mål med MVP. Avtaler nytt møte neste dag for gjennomgang av tekst til Oblig3. Deretter selvstendig arbeid med egne issues pga. tekniske problemer med mikrofoner og headset.
+**Andreas ikke tilstede**
+
 ### Torsdag 19.03
 Gjennomførte andre gruppeprogrammeringsøkt, Hedda delte skjerm og kodet med innspill fra resten, beveger oss over til mer spredt programmering fra hvert enkelt medlem fram til neste uke.
+**Kjersti måtte gå underveis etter omtrent en time**
 
 ### Onsdag 18.03
 Gjennomførte første gruppeprogrammeringsøkt, Sindre delte skjerm og kodet med innspill fra resten, planlegger en ny økt med dette neste dag
+**Alle tilstede**
 
 ### Tirsdag 17.03
 Fortsatte gjennomgang av prosjekttavlen, Definerte bedre det som var i Todo og in progress, lot backlog ligge litt løst før en senere gjennomgang underveis eller ved neste sprint.
 
 ### Onsdag 11.03
 Fikk gjennomgang av tilbakemelding til oblig 2, gikk igjennom fokus om hva som er viktig å få på plass (MVP) Kom fram til at vi trenger en bedre prosjekttavle, med bedre definerte issues. Startet gjennomgang av denne.
+**Andreas ikke tilstede**
 
 ### Torsdag 27.02
 Gruppemedlemmene jobbet videre med sine oppgaver. Gikk gjennom retrospektiv og siste finpuss. 
