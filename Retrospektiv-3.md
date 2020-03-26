@@ -1,4 +1,16 @@
-Hva har gått bra?
+Retrospektivt ser vi at teamet mangler kontinuelig flyt noe som har ført til skippertak rett før leveringsfrister og vi har derfor også havnet noe bak med tanke på MVP. Det har også blitt åpenbart at vi har en del mangler i kommunikasjon utenfor møter. Disse svakhetene har nok blitt ekstra tydelig nå i disse koronatidene hvor vi finner oss på hver vår kant av landet og nye hverdager med nye utfordringer.
+Teamet har snakket om mulig løsninger og hvordan vi kan forbedre oss. Vi velger blant annet å endre prosjektmetodikk fra scrum-basert med innslag av kanban til å sette hovedfokus på kanban metodik. For å forbedre arbeidsflyten har vi definert tydeligere roller for at vi gir hvert medlem større ansvar og eierskapsfølelse. Samtidig vil rollene bli rullert hver uke for å gi hvert team medlem breiere erfaring. Dette vil også forhåpenteligvis gi et bedre rammeverk for å sette korte frister som må opprettholdes.
 
+### Positivt:
+- Teamet kommer generelt godt overens.
+- Det er åpent for å gi konstruktiv tilbakemelding når ting ikke går som det burde eller må forbedres.
 
-Teamet sine svakheter med noe manglende flyt i starten av sprints og manglende kommunikasjon utenfor møter har blitt fremhevet i disse korona tider hvor vi plutselig havnet på hver vår kant av landet. Vi har snakket om mulig løsninger og hvordan vi kan forbedre dette. Vi velger blant annet å endre prosjektmetodikk fra scrum-basert med innslag av kanban til å sette hovedfokus på kanban metodik. På grunn av den til nå dårlige flyten ser vi nå at vi ligger noe bak på MVP. vi jobber nå med å få flyten opp for å til mer effektiv jobbing og få opp farten med tanke på MVP. 
+### Ikke fult så positivt/ svakheter:
+- Mangler kontinuelig flyt i arbeidet med prosjektet.
+- Det er tidvis for dårlig kommunikasjon utenfor møter.
+- Vi ligger bakpå med tanke på MVP.
+
+### Endringer, og hva vi jobber med fremmover:
+- Endrer prosjektmetodikk fra scrum-basert med innslag av kanban til å hovedsakelig fokusere på kanban metodik.
+- Hyppig rolle rullering (ukentlig, fredag - fredag).
+- Hyppige og korte frister, som føges opp av teamlead (frister tirsdag og fredag).
