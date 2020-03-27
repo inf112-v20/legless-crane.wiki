@@ -17,7 +17,7 @@ Gjennomførte første gruppeprogrammeringsøkt, Sindre delte skjerm og kodet med
 **Alle tilstede**
 
 ### Tirsdag 17.03
-Fortsatte gjennomgang av prosjekttavlen, Definerte bedre det som var i Todo og in progress, lot backlog ligge litt løst før en senere gjennomgang underveis eller ved neste sprint.
+Fortsatte gjennomgang av prosjekttavlen, Definerte bedre det som var i Todo og in progress, lot backlog ligge litt løst før en senere gjennomgang underveis eller ved neste sprint. **Alle tilstede**
 
 ### Onsdag 11.03
 Fikk gjennomgang av tilbakemelding til oblig 2, gikk igjennom fokus om hva som er viktig å få på plass (MVP) Kom fram til at vi trenger en bedre prosjekttavle, med bedre definerte issues. Startet gjennomgang av denne.
