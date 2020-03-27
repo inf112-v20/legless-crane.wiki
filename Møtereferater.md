@@ -1,7 +1,7 @@
 ### Torsdag 27.03
 Gjennomgang av Oblig3.md før innlevering, retrospektiv gjort og planlegging for neste sprint.
 Assigner issues og blir enige om frister.
-Generelle innleveringsfrister -> Tirsdag, Fredag
+Generelle innleveringsfrister -> Tirsdag, Fredag.
 **Alle tilstede**
 
 ###  Onsdag 26.03
@@ -13,7 +13,7 @@ Gjennomførte andre gruppeprogrammeringsøkt, Hedda delte skjerm og kodet med in
 **Kjersti måtte gå underveis etter omtrent en time**
 
 ### Onsdag 18.03
-Gjennomførte første gruppeprogrammeringsøkt, Sindre delte skjerm og kodet med innspill fra resten, planlegger en ny økt med dette neste dag
+Gjennomførte første gruppeprogrammeringsøkt, Sindre delte skjerm og kodet med innspill fra resten, planlegger en ny økt med dette neste dag.
 **Alle tilstede**
 
 ### Tirsdag 17.03
