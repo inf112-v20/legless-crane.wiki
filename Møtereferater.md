@@ -1,3 +1,16 @@
+### Fredag 03.04
+Statusoppdatering for in-progress issues.
+Planlegger litt for påsken. Alle har fått oppgaver man skal se på / jobbe med, blir litt mindre arbeidsmengde pga påsken, kommer til å ta et møte og alle er tilgjengelige for hjelp og spørsmål ila uken.
+**Alle tilstede**
+
+### Onsdag 01.04
+Det ble gjort en statussjekk på issues, hva man jobber med og hvor langt man har komt. Starttet å se på hvordan man skal løse LAN oppkobling. resten av tiden ble brukt til individuelt arbeid. 
+**Kjersti ikke tilstede**
+
+### Tirsdag 31.03
+Statusoppdatering på hvordan det går eller har gått med issues. plan videre for hvilke issues som er burde være høyst prioritert. Game state, testing, programmkort. Må begynne å få på plass LAN og multiplayer
+**Alle tilstede**
+
 ### Torsdag 27.03
 Gjennomgang av Oblig3.md før innlevering, retrospektiv gjort og planlegging for neste sprint.
 Assigner issues og blir enige om frister.
@@ -10,7 +23,7 @@ Gjennomgang om hva som må gjøres før innlevering fredag, hvilke issues som gj
 
 ### Torsdag 19.03
 Gjennomførte andre gruppeprogrammeringsøkt, Hedda delte skjerm og kodet med innspill fra resten, beveger oss over til mer spredt programmering fra hvert enkelt medlem fram til neste uke.
-**Kjersti måtte gå underveis etter omtrent en time**
+**Alle tilstede, Kjersti måtte gå underveis etter omtrent en time**
 
 ### Onsdag 18.03
 Gjennomførte første gruppeprogrammeringsøkt, Sindre delte skjerm og kodet med innspill fra resten, planlegger en ny økt med dette neste dag.
