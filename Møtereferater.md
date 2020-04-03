@@ -1,6 +1,6 @@
 ### Fredag 03.04
 Statusoppdatering for in-progress issues.
-Planlegger litt for påsken. Alle har fått oppgaver man skal se på / jobbe med, blir litt mindre arbeidsmengde pga påsken, kommer til å ta et møte og alle er tilgjengelige for hjelp og spørsmål ila uken.
+Planlegger litt for påsken. Alle har fått oppgaver man skal se på / jobbe med, blir litt mindre arbeidsmengde pga påsken, kommer til å ta et møte og alle er tilgjengelige for hjelp og spørsmål ila uken. Det ble også besluttet å beholde nåværende roller gjennom påsken , pga litt redusert kjøreplan.
 **Alle tilstede**
 
 ### Onsdag 01.04
