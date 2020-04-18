@@ -1,3 +1,12 @@
+### Onsdag 15.04
+Gruppetime. Hvordan ligger vi an? Utfordirnger med testing og multiplayer. Diskusjon på hvordan løse multiplayer over LAN og eventuelt AI spiller for 2 player modus, vi kommer til å parprogrammere for å løse dette.
+**Alle tilstede**
+
+### Onsdag 08.04
+Uformell check-in via chat. Oppdaterte hverandre på eventuelle utfordinger og hva som har blitt gjort siden sist.
+I forje møtet ble det enighet i redusert arbeidsmengde denne uken pga Påske, derfor ikke så mye å ta opp i dag.
+**Alle tilstede**
+
 ### Fredag 03.04
 Statusoppdatering for in-progress issues.
 Planlegger litt for påsken. Alle har fått oppgaver man skal se på / jobbe med, blir litt mindre arbeidsmengde pga påsken, kommer til å ta et møte og alle er tilgjengelige for hjelp og spørsmål ila uken. Det ble også besluttet å beholde nåværende roller gjennom påsken , pga litt redusert kjøreplan.
