@@ -1,3 +1,7 @@
+### Onsdag 22.04
+Gruppetime. Statusoppdatering på AI, Testing og LAN. Diskuterte hvordan oppgaver skal priorieres videre, hva som er MVP vs Nice To Have. Etter avsluttet diskusjon jobbet alle videre med sine oppgaver og eller parprogrammerte for å komme oss videre. 
+**Alle Tilstede**
+
 ### Onsdag 15.04
 Gruppetime. Hvordan ligger vi an? Utfordirnger med testing og multiplayer. Diskusjon på hvordan løse multiplayer over LAN og eventuelt AI spiller for 2 player modus, vi kommer til å parprogrammere for å løse dette.
 **Alle tilstede**
