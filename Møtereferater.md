@@ -1,9 +1,8 @@
 ### Onsdag 29.04
-Gruppetime. Gjennomgåelse av aktuelle issues som pågår i project board. 
-**Sindre og Kjersti ikke tilstede**
+Gruppetime. Gjennomgåelse av aktuelle issues som pågår i project board. **Sindre og Kjersti ikke tilstede**
 
 ### Fredag 24.04
-Gruppemøte over en "facebook-call". Kjapp oppdatering. Generelt en travel periode, gruppemedlemmene ble enige om å jobbe med hvert sitt issue/issues frem mot neste gruppemøte som avtales til å vere ila gruppetimen i førstkommende uke. 
+Gruppemøte over en "facebook-call". Kjapp oppdatering. Generelt en travel periode, gruppemedlemmene ble enige om å jobbe med hvert sitt issue/issues frem mot neste gruppemøte som avtales til å vere førstkommende onsdag (gruppetimen). 
 **Alle tilstede**
 
 
