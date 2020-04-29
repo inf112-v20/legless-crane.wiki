@@ -1,3 +1,12 @@
+### Onsdag 29.04
+Gruppetime. Gjennomgåelse av aktuelle issues som pågår i project board. 
+**Sindre og Kjersti ikke tilstede**
+
+### Fredag 23.04
+Gruppemøte over en "facebook-call". Kjapp oppdatering. Generelt en travel periode, gruppemedlemmene ble enige om å jobbe med hvert sitt issue/issues frem mot neste gruppemøte som avtales til å vere ila gruppetimen i førstkommende uke. 
+**Alle tilstede**
+
+
 ### Onsdag 22.04
 Gruppetime. Statusoppdatering på AI, Testing og LAN. Diskuterte hvordan oppgaver skal priorieres videre, hva som er MVP vs Nice To Have. Etter avsluttet diskusjon jobbet alle videre med sine oppgaver og eller parprogrammerte for å komme oss videre. 
 **Alle Tilstede**
