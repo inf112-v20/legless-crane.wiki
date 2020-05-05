@@ -1,3 +1,7 @@
+### Søndag 03.04
+Gruppemøte. Diskusjon ang hva vi ønsker å ha med i presentasjonen og planlegging om hvem som tar hvilken del.
+**Alle tilstede**
+
 ### Onsdag 29.04
 Gruppetime. Gjennomgåelse av aktuelle issues som pågår i project board. **Sindre og Kjersti ikke tilstede**
 
