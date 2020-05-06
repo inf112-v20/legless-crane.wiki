@@ -1,3 +1,5 @@
+### Generelt har vi snakket på facebook mellom møtene i varierende grad (så sant det har vært spørsmål). 
+
 ### Søndag 03.04
 Gruppemøte. Diskusjon ang hva vi ønsker å ha med i presentasjonen og planlegging om hvem som tar hvilken del.
 **Alle tilstede**
