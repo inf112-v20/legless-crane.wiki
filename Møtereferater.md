@@ -1,3 +1,7 @@
+### Onsdag 06.05
+Gruppetime. Arbeid med ObligatoriskOppgave4.md i forberedelse på siste innlevering. Diskusjoner på hva vi rekker/ønkser å fullføre av funksjonaliteter før siste innlevering på fredag.
+**Alle tilstede**
+
 ### Søndag 03.04
 Gruppemøte. Diskusjon ang hva vi ønsker å ha med i presentasjonen og planlegging om hvem som tar hvilken del.
 **Alle tilstede**
