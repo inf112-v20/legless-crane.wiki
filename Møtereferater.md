@@ -1,3 +1,9 @@
+### Fredag 01.05
+Parprogrammering. Arbeid ble gjort i Master branch.
+
+### Tirsdag 05.05
+Parprogrammering. Arbeid ble gjort i  ConflictAndLaser branch.
+
 ### Onsdag 06.05
 Gruppetime. Arbeid med ObligatoriskOppgave4.md i forberedelse på siste innlevering. Diskusjoner på hva vi rekker/ønkser å fullføre av funksjonaliteter før siste innlevering på fredag.
 **Alle tilstede**
@@ -95,7 +101,8 @@ Sindre går gjennom kode på GitHub (utgangspunkt til prosjektet). Vi blir enige
 Forsøker å koble til tv på grupperom (felles skjerm), noe som ikke ble suksess. Tanken var å gå gjennom mulig brettarkitektur. Forsøker heller muntlig kommunikasjon. Oppretter et felles google dokument. Fortsetter på deloppgavene i fellesskap, samt påbegynner deloppgave 2. Blir enige om å bruke tiden fremover på å sette oss mer inn i LibGDX (samt hele prosjektet generelt sett). 
 
 ### Onsdag 29.01
-Vi ser på den første obligatoriske oppgaven. Går "løst" gjennom deloppgave 1 og 3. Legger frem forslag til kodedelen (arkitektur) i deloppgave 4. Det blir enighet om et utgangspunkt som involverer hardkoding (lage et brett av en liste, benytte enum til effekter på brettet). Vi ser en utfordring i å forstå sammenhengen mellom forretningslogikk og den grafiske spillmotoren. Blir enige om å møtes igjen påfølgende fredag. Skal frem til da jobbe med å gå mer i dybden av oppgaven.  
+Vi ser på den første obligatoriske oppgaven. Går "løst" gjennom deloppgave 1 og 3. Legger frem forslag til kodedelen (arkitektur) i deloppgave 4. Det blir enighet om et utgangspunkt som involverer hardkoding (lage et brett av en liste, benytte enum til effekter på brettet). Vi ser en utfordring i å forstå sammenhengen mellom forretningslogikk og den grafiske spillmotoren. Blir enige om å møtes igjen påfølgende fredag. Skal frem til da jobbe med å gå mer i dybden av oppgaven.
+  
 
 ### Onsdag 22.01
 Gruppedannelse. Gjennomgåelse av øvelse 1. 
